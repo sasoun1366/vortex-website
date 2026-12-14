@@ -497,5 +497,15 @@
    ]
   }
  },
- "authOtps": {}
+ "authOtps": {
+  "989123219626": {
+   "name": "محمدرضا اسفندیاری",
+   "digest": "j72yLYvboz8d_LzqxSgzdKdDUuL-uB36q65ZDTeJSIs",
+   "sentAt": 1797265231604,
+   "expiresAt": 1797265531604,
+   "attempts": 0,
+   "day": "2026-12-14",
+   "sends": 1
+  }
+ }
 }
