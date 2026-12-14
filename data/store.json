@@ -306,7 +306,8 @@
    },
    "status": "new",
    "tracking": "",
-   "photoFileId": ""
+   "photoFileId": "",
+   "ownerMsgId": 420
   }
  },
  "users": {
