@@ -308,6 +308,47 @@
    "tracking": "",
    "photoFileId": "",
    "ownerMsgId": 420
+  },
+  "VX-261215-3255": {
+   "code": "VX-261215-3255",
+   "ts": 1797319242033,
+   "lang": "fa",
+   "items": [
+    {
+     "id": "vx-chalk-001",
+     "name": "گچ مایع ورتکس ۱۵۰ میلی‌لیتر",
+     "size": "",
+     "qty": 1,
+     "price": 700000
+    },
+    {
+     "id": "vx-wrap-001",
+     "name": "مچ‌بند تمرین ورتکس",
+     "size": "45cm",
+     "qty": 1,
+     "price": 690000
+    }
+   ],
+   "totals": {
+    "sub": 1390000,
+    "ship": 250000,
+    "total": 1640000
+   },
+   "buyer": {
+    "name": "محمدرضا اسفندیاری",
+    "phone": "989123219626",
+    "addr": "ونک ملاصدرا شیراز شمالی نبش صائب تبریزی پلاک 180 بالای بانک پاسارگاد شباویز پرواز"
+   },
+   "note": "",
+   "uid": "050c231i1i1v1d",
+   "payRef": "14058220285911",
+   "tgUser": {
+    "username": "",
+    "first_name": ""
+   },
+   "status": "paycheck",
+   "tracking": "",
+   "photoFileId": ""
   }
  },
  "users": {
